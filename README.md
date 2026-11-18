@@ -1,11 +1,8 @@
 ![terminal profile](./persona.jpg)
-![Tech Stack](https://skillicons.dev/icons?i=c,cpp,rust,go,python,docker,kubernetes,postgres,redis,kafka,nginx,ansible,aws)
+![Tech Stack](https://skillicons.dev/icons?i=c,cpp,rust,go,python,linux,bash,docker,kubernetes,postgres,kafka,rabbitmq,jenkins,ansible,aws)
 
-Backend and systems engineer focused on distributed systems and containers. 
+Backend and systems engineer focused on distributed systems and containers.  
 
-OSS contributor and recreational programmer.
+OSS contributor, recreational programmer and reverse engineer.
 
-
-Distributed Systems | Microservices | Containers | Virtualization
-
-[RESUME](https://drive.google.com/file/d/1lc4MsOaPnYs3E0G_2p_s9BZvdBN1mEm3/view?usp=sharing) | [LINKEDIN](https://www.linkedin.com/in/naveen-bharath-s) | [PORTFOLIO](https://skywalkr-dev.github.io/)
+Distributed Systems | Reverse Engineering | Containers | Virtualization
