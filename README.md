@@ -1,8 +1,8 @@
-![terminal profile](./persona.jpg)
-![Tech Stack](https://skillicons.dev/icons?i=c,cpp,rust,go,python,linux,bash,docker,kubernetes,postgres,kafka,rabbitmq,jenkins,ansible,aws)
+![terminal profile](./cat.jpg)
+![Tech Stack](https://skillicons.dev/icons?i=c,go,python,zig,linux,bash,docker,kubernetes,aws,gcp,postgres,kafka,jenkins)
 
-Backend and systems engineer focused on distributed systems and containers.  
+Working on infrastructure and systems software, with a particular interest in emulators, containers and reverse engineering.
 
-OSS contributor, recreational programmer and reverse engineer.
+Open-source contributor, recreational programmer and CTF player. Previous contributions to CNCF and Google. 
 
-Distributed Systems | Reverse Engineering | Containers | Virtualization
+Infrastructure | Containers | Emulation | Reverse Engineering 
